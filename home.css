@@ -1,0 +1,29 @@
+.this{
+    width: 200px;
+    height:200px;
+    background-color: aqua;
+    border-radius: 20px 30px 10px 30px;
+}
+img{
+    width:200px;
+    height:200px;
+    border-radius: 0px 40px 0px 40px;
+}
+img:hover{
+    border: 2px solid burlywood;
+    box-shadow: 10px 10px 10px 10px gray;
+    
+}
+.ip{
+    width: 200px;
+    height:200px;
+    background-color: aquamarine;
+
+}
+input{
+    width: 100%;
+    box-sizing: border-box;
+    
+
+
+}
